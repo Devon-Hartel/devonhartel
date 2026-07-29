@@ -3,8 +3,6 @@
 IT Support Technician with a background in application support and a recent Postgraduate Diploma in Cybersecurity with Distinction. My work focuses on troubleshooting live production systems, supporting EPOS environments, working with SQL databases, and building practical defensive security skills through labs, scripting, and documentation.
 
 ## Current Focus
-- Security operations and incident response
-- Detection engineering and use case development
 - Windows, Linux, SQL, and PowerShell
 - TryHackMe labs and blue-team learning
 
